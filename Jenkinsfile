@@ -20,6 +20,12 @@ pipeline {
             }
         }
 
+	stage('Lint') {
+            steps {
+		sh 'npm run lint'
+	     }
+	}
+
         stage('Build React App') {
             steps {
                 sh 'npm run build'
